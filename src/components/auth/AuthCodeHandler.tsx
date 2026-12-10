@@ -15,13 +15,24 @@ export function AuthCodeHandler({ children }: { children: React.ReactNode }) {
   const router = useRouter()
   const searchParams = useSearchParams()
   const code = searchParams.get('code')
+  const tokenHash = searchParams.get('token_hash')
+  const type = searchParams.get('type')
+  const nextParam = searchParams.get('next')
 
   useEffect(() => {
+    if (tokenHash && type) {
+      const params = new URLSearchParams({
+        token_hash: tokenHash,
+        type,
+      })
+      if (nextParam) {
+        params.set('next', nextParam)
+      }
+      router.replace(`/auth/callback?${params.toString()}`)
+      return
+    }
+
     if (code) {
-      // Check if this is a password reset flow
-      // Supabase may include type=recovery for password reset links
-      const type = searchParams.get('type')
-      
       // Default to update-password for password reset flows
       // If type is recovery, it's definitely a password reset
       // Otherwise, we'll default to update-password since the user is experiencing
@@ -33,10 +44,10 @@ export function AuthCodeHandler({ children }: { children: React.ReactNode }) {
       // The callback will exchange the code for a session and redirect to 'next'
       router.replace(`/auth/callback?code=${encodeURIComponent(code)}&next=${next}`)
     }
-  }, [code, router, searchParams])
+  }, [code, nextParam, router, tokenHash, type])
 
-  // If there's a code, don't render children (redirecting)
-  if (code) {
+  // If there's an auth callback parameter, don't render children (redirecting)
+  if ((tokenHash && type) || code) {
     return null
   }
 
