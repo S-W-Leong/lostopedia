@@ -11,6 +11,7 @@ See [the release guide](docs/releases.md) for version rules and release steps.
 
 ### Fixed
 
+- Auth email links for signup verification, password reset, admin invitations, email changes, and magic links now use single-use `token_hash` callbacks verified with `verifyOtp`, so they work across browsers and devices without requiring the requesting browser's PKCE cookie (while retaining `?code=` PKCE fallback).
 - Disabled messaging and notifications no longer fetch counts or lists, poll, request browser notification permission, or open Realtime subscriptions. Their API routes return 404 without database access, and notification controls are hidden while paused.
 
 ### Removed
