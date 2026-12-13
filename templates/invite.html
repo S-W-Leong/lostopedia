@@ -56,7 +56,7 @@
                       <table role="presentation" cellspacing="0" cellpadding="0" border="0" style="margin: 0 0 20px;">
                         <tr>
                           <td align="center" style="border-radius: 12px; background-color: #2457d6;">
-                            <a href="{{ .ConfirmationURL }}" style="display: inline-block; padding: 14px 24px; font-size: 15px; line-height: 20px; font-weight: 700; color: #f8fbff; text-decoration: none;">
+                            <a href="{{ .SiteURL }}/auth/callback?token_hash={{ .TokenHash }}&amp;type=invite&amp;next=/update-password" style="display: inline-block; padding: 14px 24px; font-size: 15px; line-height: 20px; font-weight: 700; color: #f8fbff; text-decoration: none;">
                               Accept invitation
                             </a>
                           </td>
@@ -66,7 +66,7 @@
                         If the button doesn't work, copy and paste this link into your browser:
                       </p>
                       <p style="margin: 0 0 20px; word-break: break-all; font-size: 14px; line-height: 22px;">
-                        <a href="{{ .ConfirmationURL }}" style="color: #2457d6; text-decoration: underline;">{{ .ConfirmationURL }}</a>
+                        <a href="{{ .SiteURL }}/auth/callback?token_hash={{ .TokenHash }}&amp;type=invite&amp;next=/update-password" style="color: #2457d6; text-decoration: underline;">{{ .SiteURL }}/auth/callback?token_hash={{ .TokenHash }}&amp;type=invite&amp;next=/update-password</a>
                       </p>
                       <p style="margin: 0; font-size: 14px; line-height: 22px; color: #7a8799;">
                         If you weren't expecting this invitation, you can ignore this email.
