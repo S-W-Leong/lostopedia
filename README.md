@@ -165,7 +165,7 @@ Organization setup, validation, release checks and local-auth tooling live under
 Help improve Lostopedia for more communities. Bug reports, documentation improvements and pull requests are welcome. Start with the [contributing guide](CONTRIBUTING.md), browse the [issues](https://github.com/S-W-Leong/lostopedia/issues), or [open a pull request](https://github.com/S-W-Leong/lostopedia/pulls).
 
 <p align="center">
-  <a href="https://github.com/S-W-Leong/lostopedia/graphs/contributors"><img src="https://contrib.rocks/image?repo=S-W-Leong/lostopedia" alt="Lostopedia GitHub contributors"></a>
+  <a href="https://github.com/S-W-Leong/lostopedia/graphs/contributors"><img src="https://contrib.rocks/image?repo=s-w-leong/lostopedia" alt="Lostopedia GitHub contributors"></a>
 </p>
 <p align="center"><a href="https://github.com/S-W-Leong/lostopedia/graphs/contributors">Meet the contributors</a></p>
 
