@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://lostopedia.com">
-    <img src="public/readme-banner.webp" alt="Lostopedia" width="720">
+    <img src="public/readme-banner.svg" alt="Lostopedia" width="100%">
   </a>
 
   <p><strong>An open-source, AI-assisted lost-and-found platform for communities.</strong></p>
