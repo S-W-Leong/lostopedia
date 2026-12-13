@@ -1,12 +1,9 @@
 <div align="center">
   <a href="https://lostopedia.com">
-    <img src="public/readme-banner.svg" alt="Lostopedia — Lost something? Let's help it find its way back." width="100%">
+    <img src="public/readme-banner.webp" alt="Lostopedia" width="720">
   </a>
 
-  <h1>Lostopedia</h1>
-
   <p><strong>An open-source, AI-assisted lost-and-found platform for communities.</strong></p>
-  <p>Help people reconnect with their belongings, one item at a time.</p>
 
   <p>
     <a href="https://lostopedia.com"><img alt="Live website" src="https://img.shields.io/badge/Visit-lostopedia.com-2457D6?style=flat-square"></a>
@@ -184,9 +181,3 @@ See the [changelog](CHANGELOG.md), [GitHub releases](https://github.com/S-W-Leon
 
 Lostopedia is licensed under the [Apache License 2.0](LICENSE).
 
----
-
-<div align="center">
-  <strong>Lost something? Let's help it find its way back.</strong>
-  <p><a href="https://lostopedia.com">Visit Lostopedia</a> · <a href="https://github.com/S-W-Leong/lostopedia">Star the repository</a></p>
-</div>
