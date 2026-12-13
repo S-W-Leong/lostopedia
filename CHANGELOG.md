@@ -11,7 +11,9 @@ See [the release guide](docs/releases.md) for version rules and release steps.
 
 ### Fixed
 
-- Auth email links for signup verification, password reset, admin invitations, email changes, and magic links now use single-use `token_hash` callbacks verified with `verifyOtp`, so they work across browsers and devices without requiring the requesting browser's PKCE cookie (while retaining `?code=` PKCE fallback).
+- Auth email links for signup verification, password reset, admin invitations, email changes, and magic links now use single-use `token_hash` links, so they work across browsers and devices without requiring the requesting browser's PKCE cookie (while retaining `?code=` PKCE fallback). Opening a link shows a public confirmation page; the token is redeemed with `verifyOtp` only after the recipient submits a same-origin, CSRF-protected form, so mail security scanners and link previews cannot consume it.
+- After the first of two secure email-change confirmations, recipients see a public page asking them to confirm from their other inbox instead of being sent to sign in without instructions.
+- The local Supabase Auth Site URL and redirect URLs now use `http://localhost:3000`, matching `NEXT_PUBLIC_APP_URL`, so local email-link sessions are not lost when redirecting between `127.0.0.1` and `localhost`.
 - Disabled messaging and notifications no longer fetch counts or lists, poll, request browser notification permission, or open Realtime subscriptions. Their API routes return 404 without database access, and notification controls are hidden while paused.
 
 ### Removed

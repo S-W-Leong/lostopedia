@@ -7,6 +7,9 @@ export function getAuthCodeErrorMessage(reason?: string): string {
   if (reason === 'expired_link') {
     return 'This verification link has expired. Please request a new email and try again.'
   }
+  if (reason === 'invalid_request') {
+    return 'This confirmation request could not be verified. Please open the link from your email again and confirm on the page that opens.'
+  }
   if (reason === 'missing_pkce_state') {
     return 'This link must be completed in the same browser where it was requested. Please request a new link in this browser.'
   }

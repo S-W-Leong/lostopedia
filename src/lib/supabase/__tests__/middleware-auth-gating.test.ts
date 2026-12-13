@@ -39,6 +39,8 @@ describe('isProtectedPath', () => {
     expect(isProtectedPath('/privacy')).toBe(false)
     expect(isProtectedPath('/terms')).toBe(false)
     expect(isProtectedPath('/help')).toBe(false)
+    expect(isProtectedPath('/auth/callback')).toBe(false)
+    expect(isProtectedPath('/auth/confirm')).toBe(false)
   })
 })
 
