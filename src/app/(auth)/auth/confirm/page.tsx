@@ -15,7 +15,7 @@ import {
 export const metadata: Metadata = {
   title: 'Confirm email link',
   robots: { index: false, follow: false },
-  referrer: 'no-referrer',
+  referrer: 'origin',
 }
 
 type Params = Record<string, string | string[] | undefined>
